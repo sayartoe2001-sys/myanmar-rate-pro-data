@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Dec 6, 2026, 05:58 PM",
+  "lastUpdated": "Dec 7, 2026, 02:19 AM",
   "announcementEn": "Live reference rates for Gold, Currency & Fuel in Myanmar.",
   "announcementMm": "မြန်မာပြည်တွင်း ရွှေဈေး၊ ငွေလဲနှုန်းနှင့် စက်သုံးဆီဈေးနှုန်းများကို တစ်နေရာတည်းတွင် ကြည့်ရှုတွက်ချက်နိုင်ပါသည်။",
   "worldGold": [
@@ -16,6 +16,14 @@
       "changeBuy": 0,
       "changeSell": 0,
       "history": [
+        {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 3795.15,
+          "sell": 3795.15,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
         {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
@@ -184,6 +192,14 @@
       "changeSell": 0,
       "history": [
         {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 122.02,
+          "sell": 122.02,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
+        {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
           "buy": 122.02,
@@ -350,6 +366,14 @@
       "changeBuy": 0,
       "changeSell": 0,
       "history": [
+        {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 2026.21,
+          "sell": 2026.21,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
         {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
@@ -520,6 +544,14 @@
       "changeSell": 0,
       "history": [
         {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 10230000,
+          "sell": 10330000,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
+        {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
           "buy": 10230000,
@@ -686,6 +718,14 @@
       "changeBuy": 0,
       "changeSell": 0,
       "history": [
+        {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 9620000,
+          "sell": 9720000,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
         {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
@@ -854,6 +894,14 @@
       "changeSell": 0,
       "history": [
         {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 10060000,
+          "sell": 10160000,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
+        {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
           "buy": 10060000,
@@ -1020,6 +1068,14 @@
       "changeBuy": 0,
       "changeSell": 0,
       "history": [
+        {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 9460000,
+          "sell": 9560000,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
         {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
@@ -1189,6 +1245,14 @@
       "decimals": 0,
       "history": [
         {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 5140,
+          "sell": 5240,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
+        {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
           "buy": 5140,
@@ -1350,10 +1414,18 @@
       "flag": "🇹🇭",
       "buyPrice": 151.22,
       "sellPrice": 154.16,
-      "changeBuy": -0.01,
-      "changeSell": -0.01,
+      "changeBuy": 0,
+      "changeSell": 0,
       "decimals": 2,
       "history": [
+        {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 151.22,
+          "sell": 154.16,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
         {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
@@ -1517,9 +1589,17 @@
       "buyPrice": 3968,
       "sellPrice": 4046,
       "changeBuy": 0,
-      "changeSell": 1,
+      "changeSell": 0,
       "decimals": 0,
       "history": [
+        {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 3968,
+          "sell": 4046,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
         {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
@@ -1687,6 +1767,14 @@
       "decimals": 0,
       "history": [
         {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 5564,
+          "sell": 5672,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
+        {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
           "buy": 5564,
@@ -1848,10 +1936,18 @@
       "flag": "🇬🇧",
       "buyPrice": 6668,
       "sellPrice": 6798,
-      "changeBuy": -1,
-      "changeSell": -1,
+      "changeBuy": 0,
+      "changeSell": 0,
       "decimals": 0,
       "history": [
+        {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 6668,
+          "sell": 6798,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
         {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
@@ -2019,6 +2115,14 @@
       "decimals": 0,
       "history": [
         {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 769,
+          "sell": 784,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
+        {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
           "buy": 769,
@@ -2184,6 +2288,14 @@
       "changeSell": 0,
       "decimals": 0,
       "history": [
+        {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 1228,
+          "sell": 1252,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
         {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
@@ -2351,6 +2463,14 @@
       "decimals": 2,
       "history": [
         {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 31.98,
+          "sell": 32.6,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
+        {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
           "buy": 31.98,
@@ -2516,6 +2636,14 @@
       "changeSell": 0,
       "decimals": 2,
       "history": [
+        {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 3.9,
+          "sell": 3.97,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
         {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
@@ -2683,6 +2811,14 @@
       "decimals": 0,
       "history": [
         {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 1400,
+          "sell": 1427,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
+        {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
           "buy": 1400,
@@ -2849,6 +2985,14 @@
       "decimals": 0,
       "history": [
         {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 156,
+          "sell": 159,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
+        {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
           "buy": 156,
@@ -3010,10 +3154,18 @@
       "flag": "🇦🇺",
       "buyPrice": 3383,
       "sellPrice": 3449,
-      "changeBuy": -1,
-      "changeSell": -1,
+      "changeBuy": 0,
+      "changeSell": 0,
       "decimals": 0,
       "history": [
+        {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 3383,
+          "sell": 3449,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
         {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
@@ -3181,6 +3333,14 @@
       "decimals": 0,
       "history": [
         {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 2765,
+          "sell": 2819,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
+        {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
           "buy": 2765,
@@ -3346,6 +3506,14 @@
       "changeSell": 0,
       "decimals": 0,
       "history": [
+        {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 3612,
+          "sell": 3683,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
         {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
@@ -3513,6 +3681,14 @@
       "decimals": 0,
       "history": [
         {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 656,
+          "sell": 669,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
+        {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
           "buy": 656,
@@ -3674,10 +3850,18 @@
       "flag": "🇮🇳",
       "buyPrice": 55.21,
       "sellPrice": 56.28,
-      "changeBuy": -0.02,
-      "changeSell": -0.02,
+      "changeBuy": 0,
+      "changeSell": 0,
       "decimals": 2,
       "history": [
+        {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 55.21,
+          "sell": 56.28,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
         {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
@@ -3845,6 +4029,14 @@
       "decimals": 0,
       "history": [
         {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 637,
+          "sell": 649,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
+        {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
           "buy": 637,
@@ -4010,6 +4202,14 @@
       "changeSell": 0,
       "decimals": 2,
       "history": [
+        {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 0.2,
+          "sell": 0.2,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
         {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
@@ -4177,6 +4377,14 @@
       "decimals": 2,
       "history": [
         {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 0.23,
+          "sell": 0.23,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
+        {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
           "buy": 0.23,
@@ -4343,6 +4551,14 @@
       "decimals": 2,
       "history": [
         {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 1.26,
+          "sell": 1.28,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
+        {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
           "buy": 1.26,
@@ -4504,10 +4720,18 @@
       "flag": "🇵🇭",
       "buyPrice": 80.19,
       "sellPrice": 81.75,
-      "changeBuy": -0.01,
-      "changeSell": -0.01,
+      "changeBuy": 0,
+      "changeSell": 0,
       "decimals": 2,
       "history": [
+        {
+          "dateLabel": "Dec 7, 2026",
+          "timeLabel": "02:19 AM",
+          "buy": 80.19,
+          "sell": 81.75,
+          "changeBuy": 0,
+          "changeSell": 0
+        },
         {
           "dateLabel": "Dec 6, 2026",
           "timeLabel": "05:58 PM",
@@ -4677,6 +4901,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3815,
+              "sell": 3815,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3815,
@@ -4837,6 +5069,14 @@
           "price": 3880,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3880,
+              "sell": 3880,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -4999,6 +5239,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4155,
+              "sell": 4155,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4155,
@@ -5159,6 +5407,14 @@
           "price": 5040,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5040,
+              "sell": 5040,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -5328,6 +5584,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3880,
+              "sell": 3880,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3880,
@@ -5488,6 +5752,14 @@
           "price": 3945,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3945,
+              "sell": 3945,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -5650,6 +5922,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4220,
+              "sell": 4220,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4220,
@@ -5810,6 +6090,14 @@
           "price": 5105,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5105,
+              "sell": 5105,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -5979,6 +6267,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3870,
+              "sell": 3870,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3870,
@@ -6139,6 +6435,14 @@
           "price": 3935,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3935,
+              "sell": 3935,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -6301,6 +6605,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4210,
+              "sell": 4210,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4210,
@@ -6461,6 +6773,14 @@
           "price": 5095,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5095,
+              "sell": 5095,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -6630,6 +6950,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3830,
+              "sell": 3830,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3830,
@@ -6790,6 +7118,14 @@
           "price": 3895,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3895,
+              "sell": 3895,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -6952,6 +7288,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4170,
+              "sell": 4170,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4170,
@@ -7112,6 +7456,14 @@
           "price": 5055,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5055,
+              "sell": 5055,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -7281,6 +7633,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3850,
+              "sell": 3850,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3850,
@@ -7441,6 +7801,14 @@
           "price": 3915,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3915,
+              "sell": 3915,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -7603,6 +7971,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4190,
+              "sell": 4190,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4190,
@@ -7763,6 +8139,14 @@
           "price": 5075,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5075,
+              "sell": 5075,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -7932,6 +8316,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3860,
+              "sell": 3860,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3860,
@@ -8092,6 +8484,14 @@
           "price": 3925,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3925,
+              "sell": 3925,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -8254,6 +8654,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4200,
+              "sell": 4200,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4200,
@@ -8414,6 +8822,14 @@
           "price": 5085,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5085,
+              "sell": 5085,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -8583,6 +8999,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3895,
+              "sell": 3895,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3895,
@@ -8743,6 +9167,14 @@
           "price": 3960,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3960,
+              "sell": 3960,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -8905,6 +9337,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4235,
+              "sell": 4235,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4235,
@@ -9065,6 +9505,14 @@
           "price": 5120,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5120,
+              "sell": 5120,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -9234,6 +9682,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3890,
+              "sell": 3890,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3890,
@@ -9394,6 +9850,14 @@
           "price": 3955,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3955,
+              "sell": 3955,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -9556,6 +10020,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4230,
+              "sell": 4230,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4230,
@@ -9716,6 +10188,14 @@
           "price": 5115,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5115,
+              "sell": 5115,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -9885,6 +10365,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3925,
+              "sell": 3925,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3925,
@@ -10045,6 +10533,14 @@
           "price": 3990,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3990,
+              "sell": 3990,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -10207,6 +10703,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4265,
+              "sell": 4265,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4265,
@@ -10367,6 +10871,14 @@
           "price": 5150,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5150,
+              "sell": 5150,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -10536,6 +11048,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3875,
+              "sell": 3875,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3875,
@@ -10696,6 +11216,14 @@
           "price": 3940,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3940,
+              "sell": 3940,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -10858,6 +11386,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4215,
+              "sell": 4215,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4215,
@@ -11018,6 +11554,14 @@
           "price": 5100,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5100,
+              "sell": 5100,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -11187,6 +11731,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3960,
+              "sell": 3960,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3960,
@@ -11347,6 +11899,14 @@
           "price": 4025,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4025,
+              "sell": 4025,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -11509,6 +12069,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4300,
+              "sell": 4300,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4300,
@@ -11669,6 +12237,14 @@
           "price": 5185,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5185,
+              "sell": 5185,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -11838,6 +12414,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3945,
+              "sell": 3945,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3945,
@@ -11998,6 +12582,14 @@
           "price": 4010,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4010,
+              "sell": 4010,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -12160,6 +12752,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4285,
+              "sell": 4285,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4285,
@@ -12320,6 +12920,14 @@
           "price": 5170,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5170,
+              "sell": 5170,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -12489,6 +13097,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3910,
+              "sell": 3910,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3910,
@@ -12649,6 +13265,14 @@
           "price": 3975,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3975,
+              "sell": 3975,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -12811,6 +13435,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4250,
+              "sell": 4250,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4250,
@@ -12971,6 +13603,14 @@
           "price": 5135,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5135,
+              "sell": 5135,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -13140,6 +13780,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3935,
+              "sell": 3935,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3935,
@@ -13300,6 +13948,14 @@
           "price": 4000,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4000,
+              "sell": 4000,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -13462,6 +14118,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4275,
+              "sell": 4275,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4275,
@@ -13622,6 +14286,14 @@
           "price": 5160,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5160,
+              "sell": 5160,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -13791,6 +14463,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 3975,
+              "sell": 3975,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 3975,
@@ -13951,6 +14631,14 @@
           "price": 4040,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4040,
+              "sell": 4040,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
@@ -14113,6 +14801,14 @@
           "change": 0,
           "history": [
             {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 4315,
+              "sell": 4315,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
+            {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
               "buy": 4315,
@@ -14273,6 +14969,14 @@
           "price": 5200,
           "change": 0,
           "history": [
+            {
+              "dateLabel": "Dec 7, 2026",
+              "timeLabel": "02:19 AM",
+              "buy": 5200,
+              "sell": 5200,
+              "changeBuy": 0,
+              "changeSell": 0
+            },
             {
               "dateLabel": "Dec 6, 2026",
               "timeLabel": "05:58 PM",
